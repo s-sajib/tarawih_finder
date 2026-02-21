@@ -1,0 +1,84 @@
+{
+  "app": {
+    "name": "Tarawih Finder",
+    "tagline": "Find the best Tarawih experience near you"
+  },
+  "nav": {
+    "home": "Home",
+    "addMosque": "Add Mosque",
+    "about": "About"
+  },
+  "home": {
+    "title": "Tarawih Finder",
+    "subtitle": "Find the best Tarawih experience near you",
+    "useMyLocation": "Use my location",
+    "noMosques": "No mosques found",
+    "loading": "Loading...",
+    "filter": {
+      "all": "All",
+      "surah": "Surah Tarawih",
+      "khatam": "Khatam Tarawih"
+    },
+    "area": {
+      "all": "All Areas",
+      "placeholder": "Select area"
+    }
+  },
+  "mosque": {
+    "tarawihType": {
+      "surah": "Surah Tarawih",
+      "khatam": "Khatam Tarawih",
+      "both": "Both"
+    },
+    "qari": "Qari",
+    "address": "Address",
+    "area": "Area",
+    "notes": "Notes",
+    "contact": "Contact",
+    "getDirections": "Get Directions",
+    "share": "Share",
+    "copyLink": "Copy Link",
+    "linkCopied": "Link copied!",
+    "distance": "{distance} km away",
+    "submittedBy": "Submitted by"
+  },
+  "add": {
+    "title": "Add Mosque",
+    "subtitle": "Add a Tarawih mosque in your area",
+    "form": {
+      "mosqueName": "Mosque Name",
+      "mosqueNameBn": "Mosque Name (Bangla)",
+      "address": "Address",
+      "area": "Area/Neighborhood",
+      "city": "City",
+      "location": "Location",
+      "locationHint": "Tap on the map or use your location",
+      "tarawihType": "Tarawih Type",
+      "qariName": "Qari Name",
+      "notes": "Notes",
+      "notesPlaceholder": "Recitation quality, timing, parking, etc.",
+      "photo": "Mosque Photo",
+      "yourName": "Your Name",
+      "contactNumber": "Contact Number",
+      "submit": "Submit",
+      "submitting": "Submitting..."
+    },
+    "success": "Mosque added successfully!",
+    "error": "Something went wrong. Please try again.",
+    "duplicate": {
+      "title": "Nearby mosques found",
+      "message": "These mosques already exist nearby:"
+    }
+  },
+  "about": {
+    "title": "About Tarawih Finder",
+    "subtitle": "Why this app was built"
+  },
+  "common": {
+    "language": "বাং",
+    "back": "Go Back",
+    "close": "Close",
+    "error": "Something went wrong",
+    "retry": "Try again"
+  }
+}
